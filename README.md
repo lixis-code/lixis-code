@@ -10,7 +10,9 @@ I am looking for a work-study program (alternance) for the 2027/2028 academic ye
 - ✨ **Currently building:** 
   - Company project: Starboard 
   - Portfolio
-- 📚 **Currently learning:** PHP and rust
+- 📚 **Currently learning:**
+  - PHP
+  - Rust
 - 🎯 **Goals:** 
   - Secure a work-study position
   - Build diverse projects to gain experience and explore different possibilities
