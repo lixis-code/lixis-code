@@ -12,6 +12,7 @@ I am looking for a work-study program (alternance) for the 2027/2028 academic ye
   - Portfolio
 - 📚 **Currently learning:**
   - PHP
+  - SQL
   - Rust
 - 🎯 **Goals:** 
   - Secure a work-study position
